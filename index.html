@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aavya Dreamscapes | Real Estate, Architecture & Interiors</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-purple: #1b0c26;
+            --card-purple: #2a153c;
+            --rose-gold: #e2b49a;
+            --gold-light: #f4d3c2;
+            --text-main: #ffffff;
+            --text-sub: #d0c2d8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-purple);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+            width: 100%;
+        }
+
+        /* Branding Section */
+        .brand-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .logo-badge {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 1.5rem auto;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--rose-gold), #b8866b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+            border: 2px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .logo-text {
+            color: var(--bg-purple);
+            font-size: 2.4rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+        }
+
+        .brand-header h1 {
+            font-size: 2.4rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+            font-weight: 700;
+        }
+
+        .brand-header p {
+            color: var(--rose-gold);
+            letter-spacing: 4px;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* Cards Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .card {
+            background-color: var(--card-purple);
+            border: 1px solid rgba(226, 180, 154, 0.2);
+            border-radius: 12px;
+            padding: 1.8rem;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+        }
+
+        .card h2 {
+            color: var(--gold-light);
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h2 i {
+            color: var(--rose-gold);
+        }
+
+        .card p, .card ul {
+            color: var(--text-sub);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Commission Callout */
+        .commission-box {
+            background: linear-gradient(90deg, rgba(226, 180, 154, 0.15), rgba(42, 21, 60, 0.8));
+            border-left: 4px solid var(--rose-gold);
+            padding: 1.2rem 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2.5rem;
+        }
+
+        .commission-box h3 {
+            color: var(--gold-light);
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .commission-box p {
+            color: var(--text-sub);
+            font-size: 0.95rem;
+        }
+
+        /* WhatsApp Button */
+        .cta-wrapper {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background-color: #25d366;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 1rem 2.2rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #20ba5a;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: rgba(0,0,0,0.2);
+            color: var(--text-sub);
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(226, 180, 154, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="brand-header">
+            <div class="logo-badge">
+                <span class="logo-text">AD</span>
+            </div>
+            <h1>Aavya Dreamscapes</h1>
+            <p>Architect &bull; Interiors &bull; Real Estate</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h2><i class="fas fa-layer-group"></i> Our Work</h2>
+                <ul>
+                    <li>&bull; Real Estate Sales & Purchasing</li>
+                    <li>&bull; Architectural Design & Layouts</li>
+                    <li>&bull; Residential & Commercial Interiors</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2><i class="fas fa-user-tie"></i> Contact Info</h2>
+                <p><strong>Owner:</strong> Damanpreet Singh Pabla</p>
+                <p><strong>Phone:</strong> +91 76588 83744</p>
+            </div>
+
+            <div class="card">
+                <h2><i class="fas fa-map-marker-alt"></i> Location</h2>
+                <p>Morinda Road, Kurali,<br>Near Preet Glass House,<br>Mohali, Punjab - 140103</p>
+            </div>
+        </div>
+
+        <div class="commission-box">
+            <h3><i class="fas fa-handshake"></i> Commission Policy</h3>
+            <p><strong>1% Commission</strong> from both sides (Purchaser & Seller), payable on the day of declaration.</p>
+        </div>
+
+        <div class="cta-wrapper">
+            <a href="https://wa.me/917658883744?text=Hello%20Aavya%20Dreamscapes,%20I%20would%20like%20to%20inquire%20about%20your%20services." class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp" style="font-size: 1.4rem;"></i> Chat on WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Aavya Dreamscapes | Morinda Road, Kurali, Punjab
+    </footer>
+
+</body>
+</html>
+ 
